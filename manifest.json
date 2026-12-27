@@ -1,0 +1,18 @@
+{
+  "name": "Private Vault — E2E暗号化ギャラリー",
+  "short_name": "Private Vault",
+  "description": "ゼロ知識E2E暗号化と3×3パターンロックを備えたプライベート写真・動画ギャラリー",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
