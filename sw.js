@@ -1,5 +1,5 @@
-const CACHE_NAME = 'dist-20261227-222847';
-const ASSET_VER = '20261227-222847';
+const CACHE_NAME = 'dist-20261227-232222';
+const ASSET_VER = '20261227-232222';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
