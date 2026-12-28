@@ -1,5 +1,5 @@
-const CACHE_NAME = 'dist-20261228-202258';
-const ASSET_VER = '20261228-202258';
+const CACHE_NAME = 'dist-20261228-203447';
+const ASSET_VER = '20261228-203447';
 
 // ============================================================================
 // Private Vault 超高速 HTTP Range 206 ストリーミング復号エンジン (PVLT v3)
